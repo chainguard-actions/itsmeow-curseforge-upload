@@ -13,6 +13,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v3.0.0 | [`v3.0.0`](https://github.com/chainguard-actions/itsmeow-curseforge-upload/tree/v3.0.0) | [`3c78af1`](https://github.com/itsmeow/curseforge-upload/commit/3c78af1b2e009b4bc866bfc53c130cc5830222b7) | — |
 | v3.1.2 | [`v3.1.2`](https://github.com/chainguard-actions/itsmeow-curseforge-upload/tree/v3.1.2) | [`1493c44`](https://github.com/itsmeow/curseforge-upload/commit/1493c4408b462f2ad8beb600f09c505e0c158397) | [`HARDENING.md`](https://github.com/chainguard-actions/itsmeow-curseforge-upload/blob/v3.1.2/HARDENING.md) |
 | v3.2.0 | [`v3.2.0`](https://github.com/chainguard-actions/itsmeow-curseforge-upload/tree/v3.2.0) | [`770e3aa`](https://github.com/itsmeow/curseforge-upload/commit/770e3aa05c991b64710c6a33c006024684a7aee4) | [`HARDENING.md`](https://github.com/chainguard-actions/itsmeow-curseforge-upload/blob/v3.2.0/HARDENING.md) |
+| v3.2.1 | [`v3.2.1`](https://github.com/chainguard-actions/itsmeow-curseforge-upload/tree/v3.2.1) | [`90e00f4`](https://github.com/itsmeow/curseforge-upload/commit/90e00f4156001396a9eb17a4390576e7f57b9d8d) | [`HARDENING.md`](https://github.com/chainguard-actions/itsmeow-curseforge-upload/blob/v3.2.1/HARDENING.md) |
 
 ## Privacy
 
