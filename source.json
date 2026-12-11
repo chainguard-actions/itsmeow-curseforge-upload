@@ -1,6 +1,16 @@
 {
   "owner": "itsmeow",
   "repo": "curseforge-upload",
-  "version": "",
-  "url": "https://github.com/itsmeow/curseforge-upload"
+  "version": "v3.2.2",
+  "commit_sha": "db1382b7613c1bb2caa8d1b5c9eb038b789e4bd0",
+  "url": "https://github.com/itsmeow/curseforge-upload",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/itsmeow/curseforge-upload/v3.2.2/sha256-050d05117e6e1b2efd63db3a002030c7c6b2df71e3d94ec4854cb9b93b3b014b.tar.gz",
+    "sha256": "050d05117e6e1b2efd63db3a002030c7c6b2df71e3d94ec4854cb9b93b3b014b",
+    "size_bytes": 92342
+  }
 }
